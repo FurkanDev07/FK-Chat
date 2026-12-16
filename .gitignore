@@ -1,0 +1,19 @@
+# Generated files and local configuration
+.gradle/
+**/build/
+**/bin/
+**/obj/
+local.properties
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.vs/
+*.user
+node_modules/
+artifacts/
